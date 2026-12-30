@@ -24,6 +24,8 @@ Some PDFs, including new ones, only name the table that turns their codes into c
 
 ### Other tools
 
+- [three-minute-noodles](https://github.com/neconeco0306/three-minute-noodles): can your AI wait three minutes without a clock? One ate after 13 seconds and said 120.
+- [same-picture](https://github.com/neconeco0306/same-picture): finds the parts of a video where nothing much changes on screen.
 - [cutchar](https://github.com/neconeco0306/cutchar): finds code that breaks Japanese text or emoji where a stream is cut into chunks.
 - [subprocess-encoding](https://github.com/neconeco0306/subprocess-encoding): which encoding each program really writes on Windows, and the Python calls that read it wrongly.
 - [eval-autopsy](https://github.com/neconeco0306/eval-autopsy): is a low benchmark score the model's fault, or the scorer's?
