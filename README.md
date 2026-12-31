@@ -26,6 +26,7 @@ Some PDFs, including new ones, only name the table that turns their codes into c
 ### Other tools
 
 - [ai-oracle](https://github.com/neconeco0306/ai-oracle): what does your AI think will happen in 2027? Ask once, seal the answer, open it in a year.
+- [ai-eyechart](https://github.com/neconeco0306/ai-eyechart): an eye test for AI. How small a detail can your model see?
 - [three-minute-noodles](https://github.com/neconeco0306/three-minute-noodles): can your AI wait three minutes without a clock? One ate after 13 seconds and said 120.
 - [same-picture](https://github.com/neconeco0306/same-picture): finds the parts of a video where nothing much changes on screen.
 - [cutchar](https://github.com/neconeco0306/cutchar): finds code that breaks Japanese text or emoji where a stream is cut into chunks.
