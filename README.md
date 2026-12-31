@@ -7,6 +7,7 @@ I find and fix bugs that make software silently lose Japanese, Chinese or Korean
 | Project | What was wrong |
 |---|---|
 | [pypdf #4739](https://github.com/py-pdf/pypdf/pull/4739), a PDF library for Python | Japanese and Korean text in some PDFs came out as other characters, without an error. Merged in December 2026, for the next release. |
+| [pypdf #4753](https://github.com/py-pdf/pypdf/pull/4753) | The same problem in Chinese text, simplified and traditional, with six more encodings. Merged in December 2026, for the next release. |
 | [encoding.js #73](https://github.com/polygonplanet/encoding.js/pull/73) | Some characters turned into `?` when converting to Shift_JIS, since version 2.3.0. Merged in December 2026, for the next release. |
 | [Janome #178](https://github.com/mocobeta/janome/pull/178), a Japanese text analyzer for Python | A word you registered in your own dictionary could come back as an unknown word, without its reading. |
 | [Janome #179](https://github.com/mocobeta/janome/pull/179) | Tokens could not be copied or pickled. |
@@ -24,6 +25,7 @@ Some PDFs, including new ones, only name the table that turns their codes into c
 
 ### Other tools
 
+- [ai-oracle](https://github.com/neconeco0306/ai-oracle): what does your AI think will happen in 2027? Ask once, seal the answer, open it in a year.
 - [three-minute-noodles](https://github.com/neconeco0306/three-minute-noodles): can your AI wait three minutes without a clock? One ate after 13 seconds and said 120.
 - [same-picture](https://github.com/neconeco0306/same-picture): finds the parts of a video where nothing much changes on screen.
 - [cutchar](https://github.com/neconeco0306/cutchar): finds code that breaks Japanese text or emoji where a stream is cut into chunks.
