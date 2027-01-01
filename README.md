@@ -18,13 +18,28 @@ Some PDFs, including new ones, only name the table that turns their codes into c
 
 - **How often:** in [76 of 651 public Japanese PDFs](https://github.com/neconeco0306/japanese-pdf-survey), about 1 in 9, half or more of the Japanese was lost. I read them with pdf.js, a common PDF library, with the same settings as n8n, an automation tool.
 - **Which readers:** [cjk-pdf-survival](https://github.com/neconeco0306/cjk-pdf-survival) tests PDF readers with small sample files.
-- **Reported, still open:** [n8n](https://github.com/n8n-io/n8n/issues/48864), [LobeHub](https://github.com/lobehub/lobehub/issues/26247), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/issues/8039), [Cherry Studio](https://github.com/CherryHQ/cherry-studio/issues/31025) (reproduced by their QA), [Chatbox](https://github.com/chatboxai/chatbox/issues/4251), [big-AGI](https://github.com/enricoros/big-AGI/issues/1344).
-- **Reported, then fixed by the project:** [LibreChat](https://github.com/LibreChat-AI/LibreChat/issues/22017).
+- **Reported, still open:** [n8n](https://github.com/n8n-io/n8n/issues/48864), [LobeHub](https://github.com/lobehub/lobehub/issues/26247), [Cherry Studio](https://github.com/CherryHQ/cherry-studio/issues/31025) (reproduced by their QA), [Chatbox](https://github.com/chatboxai/chatbox/issues/4251), [big-AGI](https://github.com/enricoros/big-AGI/issues/1344).
+- **Reported, then fixed by the project:** [pdf-reader](https://github.com/yob/pdf-reader/issues/735), a PDF library for Ruby with about 124 million downloads in total (for the next release), [LibreChat](https://github.com/LibreChat-AI/LibreChat/issues/22017) and [Vibe-Research](https://github.com/simonlin1212/Vibe-Research/issues/74) (in version 2.3.3).
+- **Reported, will not be changed:** [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/issues/8039).
+- **For your own app:** [pdfjs-cmaps](https://github.com/neconeco0306/pdfjs-cmaps) gives these tables to PDF.js as JavaScript modules, so they are not lost in a bundle.
 - **Fix waiting for review:** [Cherry Studio](https://github.com/CherryHQ/cherry-studio/pull/31027).
 - **Try it:** [open a PDF in your browser](https://neconeco0306.github.io/pdf-kuronuri/) to see which text an AI could miss, and save a repaired copy (page in Japanese). There is also a [command-line repair tool](https://github.com/neconeco0306/cjk-pdf-repair).
 
+### Forks of packages that are no longer updated
+
+Same way to use them, with fixes for problems that people reported. Each README lists what is different and what is not tested.
+
+- [license-webpack-plugin-next](https://github.com/neconeco0306/license-webpack-plugin-next): in a production build of 74 popular packages, the original lists 69 of 231 packages. This one lists all.
+- [browser-image-compression-next](https://github.com/neconeco0306/browser-image-compression-next): makes images smaller in the browser, without loading code from a CDN.
+- [exifr-next](https://github.com/neconeco0306/exifr-next): reads the metadata of photos.
+- [word-extractor-next](https://github.com/neconeco0306/word-extractor-next): reads the text of Word files.
+- [ansi-to-html-next](https://github.com/neconeco0306/ansi-to-html-next): turns colored terminal output into HTML.
+
 ### Other tools
 
+- [night-sky](https://neconeco0306.github.io/night-sky/): everyone on GitHub has a star in this night sky. Find yours, and its address.
+- [swagger-ui-plugin-oauth-schemes](https://github.com/neconeco0306/swagger-ui-plugin-oauth-schemes): a different `client_id` and scopes for each OAuth provider in Swagger UI.
+- [swagger-ui-plugin-example-hints](https://github.com/neconeco0306/swagger-ui-plugin-example-hints) and [docsify-versions](https://github.com/neconeco0306/docsify-versions): small plugins for API pages and docs.
 - [ai-oracle](https://github.com/neconeco0306/ai-oracle): what does your AI think will happen in 2027? Ask once, seal the answer, open it in a year.
 - [ai-eyechart](https://github.com/neconeco0306/ai-eyechart): an eye test for AI. How small a detail can your model see?
 - [three-minute-noodles](https://github.com/neconeco0306/three-minute-noodles): can your AI wait three minutes without a clock? One ate after 13 seconds and said 120.
