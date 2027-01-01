@@ -31,6 +31,7 @@ Same way to use them, with fixes for problems that people reported. Each README 
 
 - [license-webpack-plugin-next](https://github.com/neconeco0306/license-webpack-plugin-next): in a production build of 74 popular packages, the original lists 69 of 231 packages. This one lists all.
 - [browser-image-compression-next](https://github.com/neconeco0306/browser-image-compression-next): makes images smaller in the browser, without loading code from a CDN.
+- [accounting-continued](https://github.com/neconeco0306/accounting-continued): formats numbers as money. Of 1,000,000 amounts with half a cent, the original rounds 65,628 wrong, and this one none.
 - [turndown-plugin-gfm-next](https://github.com/neconeco0306/turndown-plugin-gfm-next): turns HTML tables into Markdown tables, and keeps values in the right column when cells are merged.
 - [react-date-range-continued](https://github.com/neconeco0306/react-date-range-continued): choose dates and date ranges in React 16 to 19.
 - [react-csv-next](https://github.com/neconeco0306/react-csv-next): a button that saves data as a CSV file, for React.
