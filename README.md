@@ -31,6 +31,10 @@ Same way to use them, with fixes for problems that people reported. Each README 
 
 - [license-webpack-plugin-next](https://github.com/neconeco0306/license-webpack-plugin-next): in a production build of 74 popular packages, the original lists 69 of 231 packages. This one lists all.
 - [browser-image-compression-next](https://github.com/neconeco0306/browser-image-compression-next): makes images smaller in the browser, without loading code from a CDN.
+- [turndown-plugin-gfm-next](https://github.com/neconeco0306/turndown-plugin-gfm-next): turns HTML tables into Markdown tables, and keeps values in the right column when cells are merged.
+- [react-date-range-continued](https://github.com/neconeco0306/react-date-range-continued): choose dates and date ranges in React 16 to 19.
+- [react-csv-next](https://github.com/neconeco0306/react-csv-next): a button that saves data as a CSV file, for React.
+- [email-addresses-next](https://github.com/neconeco0306/email-addresses-next): reads email addresses and lists of them.
 - [exifr-next](https://github.com/neconeco0306/exifr-next): reads the metadata of photos.
 - [word-extractor-next](https://github.com/neconeco0306/word-extractor-next): reads the text of Word files.
 - [ansi-to-html-next](https://github.com/neconeco0306/ansi-to-html-next): turns colored terminal output into HTML.
